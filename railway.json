@@ -1,9 +1,6 @@
 {
-  "build": {
-    "builder": "python",
-    "pythonVersion": "3.11"
-  },
+  "$schema": "https://railway.com/railway.schema.json",
   "deploy": {
-    "command": "python main.py"
+    "startCommand": "python main.py"
   }
 }
