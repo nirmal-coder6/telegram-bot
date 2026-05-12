@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import telegram; import aiohttp; import dotenv\")",
+      "Bash(python main.py)",
+      "Bash(pip show *)",
+      "Bash(findstr Version)",
+      "Bash(nslookup *)",
+      "Bash(ping *)",
+      "Bash(curl *)",
+      "Bash(Get-Content *)",
+      "Bash(git *)"
+    ]
+  }
+}
